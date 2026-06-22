@@ -179,7 +179,12 @@ When the user later shows the artifact and meets the criterion, congratulate bri
 - 产出:
 - 里程碑:
 
-第 31-60 天: 建你的 5C
+第 31-45 天: 学会指挥 AI(L3,最关键的一跃)
+- 练习:
+- 产出:
+- 里程碑:
+
+第 46-60 天: 建你的 5C(L4)
 - 练习:
 - 产出:
 - 里程碑:
