@@ -10,6 +10,8 @@
 
 **用 ChatGPT 的人,点开就能聊 👉 [Navi · AI Native Professional Coach](https://chatgpt.com/g/g-6a38da6b57e081918c164f217a3d133c-navi-ai-native-professional-coach)** · 用 Claude 的人,往下看 [怎么用 / How to use](#怎么用--how-to-use) 把它装成 Skill。
 
+> **跟直接问 ChatGPT「帮我缓解 AI 焦虑」有什么不同?** ChatGPT 给你一段安慰就结束;Navi 给你一个**定级**、一个**今天就能交付的练习**(三桶表 / 验证清单 / onlyness 陈述)、一条**卡着升级判据一级级往上**的路径。安慰是一次性的;阶梯是能爬完的。
+
 ---
 
 ## 这是什么 / What it is
@@ -22,6 +24,8 @@
 | **《Agents, Robots, and Us: Skill Partnerships in the Age of AI》** — McKinsey Global Institute | 结构与硬数据:72% 人机伙伴区、AI fluency、orchestrator-not-executor、技能消失/进化/留存三路径 |
 
 两本互补:报告给「人机怎么分工」的 **why/what**,书给「人怎么重新定位」的 **how/who**。
+
+**最适合**:靠流程和经验吃饭的职能岗中层(供应链 / 财务 / HR / 运营 / 采购),35+、第一次感到「我攒的十年经验会不会被一个 agent 抹平」。
 
 ## 核心:6 级 AI 素养跃迁阶梯
 

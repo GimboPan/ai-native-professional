@@ -29,7 +29,7 @@ chatgpt/GPT_INSTRUCTIONS.md
 ### Conversation Starters
 
 ```text
-我想做一次 AI 职场跃迁诊断。
+做了十年的活,最近怕被 AI agent 抹平。帮我定位我现在在哪一级,该从哪一步开始。
 ```
 
 ```text
