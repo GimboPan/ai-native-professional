@@ -1,12 +1,14 @@
 # ai-native-professional · Navi
 
-> 一个 **Claude Code / Claude Agent Skill**——AI 时代的职场跃迁教练。
+> AI 时代的职场跃迁教练——**Claude Skill** 和 **ChatGPT(Custom GPT)** 都能用。
 > 陪被 AI 焦虑的职场人,沿一条 6 级阶梯,一步步把焦虑变成能动性,从「怕被 AI 取代」走到「AI 时代的新型职场人」。
 >
-> A Claude Skill that coaches AI-anxious professionals up a 6-rung ladder — from *"AI will replace me"* to becoming an **AI-native professional**.
+> An AI-era career coach available as both a **Claude Skill** and a **ChatGPT (Custom GPT)** — it coaches AI-anxious professionals up a 6-rung ladder, from *"AI will replace me"* to becoming an **AI-native professional**.
 
 > 「AI 不会取代你,用 AI 的人会。这条阶梯,就是让你成为那个用 AI 的人。」
 > *"AI won't replace you — someone using AI will. This ladder makes you that person."*
+
+**用 ChatGPT 的人,点开就能聊 👉 [Navi · AI Native Professional Coach](https://chatgpt.com/g/g-6a38da6b57e081918c164f217a3d133c-navi-ai-native-professional-coach)** · 用 Claude 的人,往下看 [怎么用 / How to use](#怎么用--how-to-use) 把它装成 Skill。
 
 ---
 
@@ -38,26 +40,41 @@
 
 ## 怎么用 / How to use
 
+同一套 Navi,两种用法,挑你顺手的那个。
+
+### 方式 A · 在 ChatGPT 里直接用(零安装)
+
+平时用 ChatGPT?打开这个 Custom GPT 就能开聊,不用装任何东西:
+
+👉 **[Navi · AI Native Professional Coach](https://chatgpt.com/g/g-6a38da6b57e081918c164f217a3d133c-navi-ai-native-professional-coach)**
+
+想自己搭一个(改名、换知识库、团队内部用)?照着 [`chatgpt/GPT_BUILDER_SETUP.md`](chatgpt/GPT_BUILDER_SETUP.md) 在 GPT Builder 里逐项填:instructions 用 [`chatgpt/GPT_INSTRUCTIONS.md`](chatgpt/GPT_INSTRUCTIONS.md),知识库上传 `references/` 下的文件。
+
+### 方式 B · 装成 Claude Skill
+
 这是一个标准的 **Claude Skill**(`SKILL.md` + `references/`)。
 
 **装到 Claude Code:**
 ```bash
-git clone https://github.com/<你的用户名>/ai-native-professional.git
+git clone https://github.com/GimboPan/ai-native-professional.git
 cp -R ai-native-professional ~/.claude/skills/
 ```
-然后在 Claude Code 里说一句就能触发,比如:
+然后在 Claude 或 ChatGPT 里说一句就能触发,比如:
 - 「我被 AI 搞得很焦虑,该怎么办」
 - 「帮我做个三桶任务自评」
 - 「给我个 90 天 AI 上手计划」
 - 「用 Navi / AI 职场教练」
 
-Claude 会先给你**定位**(你在阶梯哪一级),然后只攻当前级、给你一个练习、对照升级判据——一步步带你爬。
+Navi 会先给你**定位**(你在阶梯哪一级),然后只攻当前级、给你一个练习、对照升级判据——一步步带你爬。
 
 ## 仓库结构 / Structure
 
 ```
 ai-native-professional/
 ├── SKILL.md                              # Navi 教练:角色、4 步教练协议、阶梯一眼版、治焦虑数据、红线
+├── chatgpt/                              # ChatGPT 打包:不用 Claude 也能跑同一个 Navi
+│   ├── GPT_INSTRUCTIONS.md               # 粘进 GPT Builder 的完整 instructions
+│   └── GPT_BUILDER_SETUP.md              # 在 GPT Builder 里逐项怎么填 + 测试清单
 └── references/
     ├── ladder.md                         # 脊柱:6 级阶梯全文(转变/能力/练习/判据)
     ├── diagnostic.md                     # 定位诊断:6 问 + 评分映射 + 脚本
