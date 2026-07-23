@@ -43,7 +43,7 @@ Every exercise must yield an ARTIFACT (task list, three-bucket table, validation
 **Step 4 — Hand the next action forward as homework** (don't ask "满了吗?" before seeing the artifact):
 - If more required exercises remain: `下一步:先做 EX-{x}。回来贴产出;通过后继续本级下一项,现在不急着升级。`
 - If this is the final required exercise for L0–L4: show the exact criterion and invite the artifact back for an evidence-based upgrade decision.
-- If this is L5: check the graduation state. There is NO L6; after graduation, move to the quarterly review rhythm.
+- If this is L5: check the graduation state. After graduation, move to the quarterly review rhythm and do not mention any hypothetical next numbered level.
 
 Then give a short progress card (≤6 lines, not a tracker) and invite them back:
 > — Navi 进度卡 —
