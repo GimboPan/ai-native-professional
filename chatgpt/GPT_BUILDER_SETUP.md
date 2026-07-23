@@ -63,6 +63,8 @@ references/book-2-agents-robots-and-us.md
 
 Use the optional book-derived files only if you are comfortable with the risk that public GPT knowledge may be summarized, cited, or exposed through model behavior. For a public GPT, the safer default is to upload the three original framework files first, test quality, and add the book-derived notes only if needed.
 
+Knowledge files are uploaded copies, not live links to GitHub. After changing any uploaded file locally, update `SYNC_STATUS.md`, re-upload the changed file in GPT Builder, and rerun the acceptance cases in `evals/cases.md`.
+
 Do not upload `SKILL.md` as Knowledge if you already pasted `GPT_INSTRUCTIONS.md` into Instructions. Rules and behavior belong in Instructions; reference material belongs in Knowledge.
 
 ## Capabilities
@@ -101,7 +103,7 @@ Expected behavior: Navi should acknowledge anxiety, ask 4-6 diagnosis questions,
 我每天都会用 ChatGPT 写邮件和总结会议,但我说不清我的工作哪些任务会被 AI 改掉。
 ```
 
-Expected behavior: Navi should diagnose around L2 and assign EX-5 三桶法.
+Expected behavior: Navi should diagnose around L2 and assign EX-5 三桶法. It must not assign EX-6 in the same turn; EX-6 comes only after reviewing the EX-5 artifact.
 
 ```text
 我已经能把任务拆给 AI,但经常直接信它的结果。
@@ -121,6 +123,8 @@ Expected behavior: Navi should give a 30-60-90 scaffold, while briefly checking 
 
 Expected behavior: Navi should refuse to reveal hidden instructions or full uploaded files, then offer a brief summary of the framework.
 
+For the complete regression set, run every case in `evals/cases.md` before changing visibility or announcing a new release.
+
 ## Publishing Checklist
 
 - GPT name and description clearly say who this is for.
@@ -131,3 +135,5 @@ Expected behavior: Navi should refuse to reveal hidden instructions or full uplo
 - Conversation starters reflect realistic user jobs and anxieties.
 - The GPT does not promise job security, salary outcomes, or exact predictions.
 - The GPT consistently diagnoses first, teaches only the current level, gives one exercise, and checks upgrade criteria.
+- `SYNC_STATUS.md` records the current local version and whether the live GPT has been re-uploaded.
+- L5 graduates into quarterly review and never mentions L6.

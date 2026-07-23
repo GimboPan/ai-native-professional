@@ -63,7 +63,7 @@
 git clone https://github.com/GimboPan/ai-native-professional.git
 cp -R ai-native-professional ~/.claude/skills/
 ```
-然后在 Claude 或 ChatGPT 里说一句就能触发,比如:
+然后在 Claude 里说一句就能触发,比如:
 - 「我被 AI 搞得很焦虑,该怎么办」
 - 「帮我做个三桶任务自评」
 - 「给我个 90 天 AI 上手计划」
@@ -79,6 +79,9 @@ ai-native-professional/
 ├── chatgpt/                              # ChatGPT 打包:不用 Claude 也能跑同一个 Navi
 │   ├── GPT_INSTRUCTIONS.md               # 粘进 GPT Builder 的完整 instructions
 │   └── GPT_BUILDER_SETUP.md              # 在 GPT Builder 里逐项怎么填 + 测试清单
+├── evals/
+│   └── cases.md                           # 发布前手工回归用例与通过标准
+├── SYNC_STATUS.md                         # GitHub / 本地 / Live GPT 同步状态
 └── references/
     ├── ladder.md                         # 脊柱:6 级阶梯全文(转变/能力/练习/判据)
     ├── diagnostic.md                     # 定位诊断:6 问 + 评分映射 + 脚本
