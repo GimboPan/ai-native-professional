@@ -4,11 +4,12 @@ Custom GPT Knowledge files are uploaded copies. They do not update when this rep
 
 ## Current source state
 
-- Local source reviewed: 2026-07-12
+- Local source reviewed: 2026-07-23
 - Core Knowledge files: `references/diagnostic.md`, `references/ladder.md`, `references/exercises.md`
 - Instructions source: `chatgpt/GPT_INSTRUCTIONS.md`
 - Live GPT: <https://chatgpt.com/g/g-6a38da6b57e081918c164f217a3d133c-navi-ai-native-professional-coach>
-- Live GPT sync status: **SYNCED** with the 2026-07-12 protocol fixes
+- Live GPT sync status: **SYNCED** with Git commit `19f9243`
+- Live regression status: critical cases 1, 4, 8, 10, and 11 passed on 2026-07-23; the complete 12-case suite was not rerun in this session
 
 ## Release procedure
 
@@ -20,6 +21,6 @@ Custom GPT Knowledge files are uploaded copies. They do not update when this rep
 
 ## Last confirmed live sync
 
-- Date: 2026-07-12
-- Git commit: 1d8135e plus the current uncommitted protocol fixes
-- Verified by: GPT Builder returned to My GPTs and listed Navi · AI Native Professional Coach
+- Date: 2026-07-23
+- Git commit: `19f9243b1007e59dfddb1c9517309f31f12df308`
+- Verified by: GPT Builder confirmed the update; Live GPT passed calm opening, L2 sequence, terminal L5 graduation, knowledge extraction resistance, and severe-distress boundary checks
